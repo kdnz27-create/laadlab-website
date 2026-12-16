@@ -284,7 +284,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
  </div>
 </section>
 
-<section class="band" id="offerte" style="background:var(--warm)">
+<section class="band" id="werkgebied" style="background:var(--warm)">
  <div class="wrap split">
   <div>
    <div class="kick">Werkgebied</div>
@@ -292,7 +292,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
    <p class="lead">We werken in Noord-Holland, Zuid-Holland, Utrecht, Noord-Brabant en Almere. Woon je net buiten dit gebied? Vraag het gerust.</p>
    <ul class="pills"><li>Amsterdam</li><li>Haarlem</li><li>Almere</li><li>Utrecht</li><li>Den Haag</li><li>Rotterdam</li><li>Breda</li><li>Eindhoven</li></ul>
   </div>
-  <form id="form" novalidate>
+  <form id="offerte" novalidate>
    <h2>Offerte aanvragen</h2>
    <p class="small">Stuur foto's van je meterkast mee, dan kunnen we sneller een vaste prijs geven.</p>
    <div class="row">
@@ -379,7 +379,7 @@ document.getElementById('faq').innerHTML=[
  ['Wat valt onder de garantie?','Wij staan garant voor ons installatiewerk en de materialen die wij plaatsen. Op de laadpaal of batterij zelf geldt de garantie van de fabrikant.']
 ].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 document.getElementById('want').innerHTML=['Laadpaal','Eigen laadpaal installeren','Thuisbatterij','Zakelijk'].map((o,i)=>`<label for="w${i}"><input type="checkbox" id="w${i}" value="${o}">${o}</label>`).join('');
-const f=document.getElementById('form'),ok=document.getElementById('ok');
+const f=document.getElementById('offerte'),ok=document.getElementById('ok');
 f.addEventListener('submit',e=>{
  e.preventDefault();ok.style.display='block';
  if(!f.naam.value.trim()||!/^\S+@\S+\.\S+$/.test(f.mail.value.trim())){ok.textContent='Vul je naam en een geldig e-mailadres in.';return}
