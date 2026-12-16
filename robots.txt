@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://laadlab.com/sitemap.xml
