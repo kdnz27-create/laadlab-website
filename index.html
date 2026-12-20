@@ -48,14 +48,13 @@ nav a:hover{text-decoration:underline}
 .btn:hover{background:#185a63}
 .btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.hero{background:var(--dark);color:#eef0f2}
+.hero{background:var(--warm);color:var(--ink)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .pnl{padding:16px}}
-.hero .kick{color:#7cc4cc}
-.hero .lead{color:#c3c9d0}
+.pnl{box-shadow:0 18px 40px rgba(20,30,35,.18)}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px 22px;font-size:15px;color:#c3c9d0}
-.ticks li::before{content:"✓";color:#7cc4cc;font-weight:700;margin-right:8px}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px 22px;font-size:15px;color:var(--mute)}
+.ticks li::before{content:"✓";color:var(--acc);font-weight:700;margin-right:8px}
 .pnl{background:#1a1d21;border:1px solid #30353c;border-radius:16px;padding:clamp(18px,3vw,28px)}
 .pnl .pt{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#e9c46a}
 .pnl .pt span{width:8px;height:8px;border-radius:50%;background:#e9c46a}
@@ -143,7 +142,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
   <div>
    <div class="kick">Installatie volgens NEN 1010, door NEN 3140 VP-gecertificeerde installateurs</div>
    <h1>Je laadpaal en thuisbatterij vakkundig geïnstalleerd</h1>
-   <p class="lead" style="color:#eef0f2;font-size:19px;font-weight:500">Wij installeren je laadpaal en thuisbatterij netjes en veilig, afgestemd op je meterkast, je zonnepanelen en je aansluiting.</p>
+   <p class="lead" style="color:var(--ink);font-size:19px;font-weight:500">Wij installeren je laadpaal en thuisbatterij netjes en veilig, afgestemd op je meterkast, je zonnepanelen en je aansluiting.</p>
    <p class="lead">Laadpaal al gekocht? Dan installeren we die ook. Je krijgt vooraf een vaste prijs en na afloop een opleverdossier.</p>
    <div class="cta">
     <a class="btn" href="#offerte">Vraag een offerte aan</a>
