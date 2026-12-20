@@ -291,24 +291,30 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
    <p class="lead">We werken in Noord-Holland, Zuid-Holland, Utrecht, Noord-Brabant en Almere. Woon je net buiten dit gebied? Vraag het gerust.</p>
    <ul class="pills"><li>Amsterdam</li><li>Haarlem</li><li>Almere</li><li>Utrecht</li><li>Den Haag</li><li>Rotterdam</li><li>Breda</li><li>Eindhoven</li></ul>
   </div>
-  <form id="offerte" novalidate>
+  <form id="offerte" action="https://formsubmit.co/info@laadlab.com" method="POST" enctype="multipart/form-data" novalidate>
+   <input type="hidden" name="_subject" value="Nieuwe offerteaanvraag via laadlab.com">
+   <input type="hidden" name="_next" value="https://laadlab.com/bedankt.html">
+   <input type="hidden" name="_template" value="table">
+   <input type="hidden" name="_captcha" value="false">
+   <input type="hidden" name="Waarvoor" id="waarvoor">
+   <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
    <h2>Offerte aanvragen</h2>
    <p class="small">Stuur foto's van je meterkast mee, dan kunnen we sneller een vaste prijs geven.</p>
    <div class="row">
-    <label for="naam">Naam<input id="naam" name="naam" autocomplete="name" required></label>
-    <label for="pc">Postcode<input id="pc" name="pc" autocomplete="postal-code" placeholder="1234 AB"></label>
-    <label for="mail">E-mail<input id="mail" name="mail" type="email" autocomplete="email" required></label>
+    <label for="naam">Naam<input id="naam" name="Naam" autocomplete="name" required></label>
+    <label for="pc">Postcode<input id="pc" name="Postcode" autocomplete="postal-code" placeholder="1234 AB"></label>
+    <label for="mail">E-mail<input id="mail" name="email" type="email" autocomplete="email" required></label>
    </div>
    <div class="row">
-    <label for="tel">Telefoon<input id="tel" name="tel" type="tel" autocomplete="tel"></label>
-    <fieldset><legend>Ik ben</legend><div class="chips"><label for="t0"><input type="radio" name="type" id="t0" value="Particulier" checked>Particulier</label><label for="t1"><input type="radio" name="type" id="t1" value="Zakelijk">Zakelijk</label></div></fieldset>
+    <label for="tel">Telefoon<input id="tel" name="Telefoon" type="tel" autocomplete="tel"></label>
+    <fieldset><legend>Ik ben</legend><div class="chips"><label for="t0"><input type="radio" name="Klant" id="t0" value="Particulier" checked>Particulier</label><label for="t1"><input type="radio" name="Klant" id="t1" value="Zakelijk">Zakelijk</label></div></fieldset>
    </div>
    <fieldset>
     <legend>Waarvoor wil je een offerte?</legend>
     <div class="chips" id="want"></div>
    </fieldset>
-   <label for="foto">Foto's van je meterkast (open en dicht)<input id="foto" name="foto" type="file" accept="image/*" multiple></label>
-   <label for="msg">Toelichting<textarea id="msg" name="msg" rows="4" placeholder="Bijvoorbeeld: welke auto je hebt, of je de laadpaal al hebt en hoe ver de meterkast van de parkeerplek is"></textarea></label>
+   <label for="foto">Foto's van je meterkast (open en dicht)<input id="foto" name="attachment" type="file" accept="image/*" multiple></label>
+   <label for="msg">Toelichting<textarea id="msg" name="Toelichting" rows="4" placeholder="Bijvoorbeeld: welke auto je hebt, of je de laadpaal al hebt en hoe ver de meterkast van de parkeerplek is"></textarea></label>
    <button class="btn" type="submit" style="justify-self:start">Verstuur aanvraag</button>
    <div id="ok" role="status"></div>
    <p class="small">We gebruiken je gegevens en foto's alleen om je aanvraag te beoordelen.</p>
@@ -380,9 +386,12 @@ document.getElementById('faq').innerHTML=[
 document.getElementById('want').innerHTML=['Laadpaal','Eigen laadpaal installeren','Thuisbatterij','Zakelijk'].map((o,i)=>`<label for="w${i}"><input type="checkbox" id="w${i}" value="${o}">${o}</label>`).join('');
 const f=document.getElementById('offerte'),ok=document.getElementById('ok');
 f.addEventListener('submit',e=>{
- e.preventDefault();ok.style.display='block';
- if(!f.naam.value.trim()||!/^\S+@\S+\.\S+$/.test(f.mail.value.trim())){ok.textContent='Vul je naam en een geldig e-mailadres in.';return}
- ok.innerHTML='Het formulier werkt nog niet. Mail je vraag en foto\'s gerust naar <a href="mailto:info@laadlab.com" style="color:#fff">info@laadlab.com</a>.';
+ const no=t=>{e.preventDefault();ok.style.display='block';ok.textContent=t};
+ if(!f.Naam.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value.trim()))return no('Vul je naam en een geldig e-mailadres in.');
+ const mb=[...f.attachment.files].reduce((a,x)=>a+x.size,0)/1048576;
+ if(mb>10)return no('Je foto\'s zijn samen te groot (max. 10 MB). Kies minder of kleinere foto\'s.');
+ document.getElementById('waarvoor').value=[...f.querySelectorAll('#want input:checked')].map(x=>x.value).join(', ');
+ ok.style.display='block';ok.textContent='Bezig met versturen...';f.querySelector('button[type=submit]').disabled=true;
 });
 }
 </script>
