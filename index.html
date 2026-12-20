@@ -388,10 +388,22 @@ const f=document.getElementById('offerte'),ok=document.getElementById('ok');
 f.addEventListener('submit',e=>{
  const no=t=>{e.preventDefault();ok.style.display='block';ok.textContent=t};
  if(!f.Naam.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value.trim()))return no('Vul je naam en een geldig e-mailadres in.');
- const mb=[...f.attachment.files].reduce((a,x)=>a+x.size,0)/1048576;
- if(mb>10)return no('Je foto\'s zijn samen te groot (max. 10 MB). Kies minder of kleinere foto\'s.');
+ const big=l=>l.reduce((a,x)=>a+x.size,0)>10485760,tooBig='Je foto\'s zijn samen te groot (max. 10 MB). Kies minder of kleinere foto\'s.';
+ if(!window.DataTransfer&&big([...f.attachment.files]))return no(tooBig);
  document.getElementById('waarvoor').value=[...f.querySelectorAll('#want input:checked')].map(x=>x.value).join(', ');
  ok.style.display='block';ok.textContent='Bezig met versturen...';f.querySelector('button[type=submit]').disabled=true;
+ const fs=[...f.attachment.files];
+ if(!fs.length||!window.DataTransfer)return;
+ e.preventDefault();
+ const shrink=x=>new Promise(res=>{if(!x.type.startsWith('image/')||x.size<400000)return res(x);const u=URL.createObjectURL(x),im=new Image();
+  im.onload=()=>{const k=Math.min(1,1600/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
+   c.toBlob(bl=>res(bl&&bl.size<x.size?new File([bl],x.name.replace(/\.\w+$/,'')+'.jpg',{type:'image/jpeg'}):x),'image/jpeg',.8)};
+  im.onerror=()=>res(x);im.src=u});
+ const btn=f.querySelector('button[type=submit]');
+ Promise.all(fs.map(shrink)).then(out=>{
+  if(big(out)){ok.textContent=tooBig;btn.disabled=false;return}
+  const dt=new DataTransfer();out.forEach(x=>dt.items.add(x));f.attachment.files=dt.files;HTMLFormElement.prototype.submit.call(f)
+ }).catch(()=>HTMLFormElement.prototype.submit.call(f));
 });
 }
 </script>
