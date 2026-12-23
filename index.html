@@ -123,6 +123,15 @@ footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,
 footer h3{color:#fff;font-size:17px}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
 .legal{border-top:1px solid #30343a;margin-top:34px;padding-top:16px;font-size:14px;color:#9aa2ac;display:flex!important;flex-wrap:wrap;gap:8px 22px}
+/* Eigen stijl van deze site */
+@font-face{font-family:Sora;font-weight:100 800;font-display:swap;src:url(/fonts/sora.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(/fonts/figtree.woff2) format("woff2")}
+:root{--warm:light-dark(#e8f3f4,#0e2a2f);--dark:#0c3840;--dark2:#134a54}
+body,input,textarea{font-family:Figtree,system-ui,sans-serif}
+h1,h2,h3,summary,.step b{font-family:Sora,system-ui,sans-serif;font-weight:600;letter-spacing:-.025em}
+h1{font-size:clamp(33px,4.4vw,50px);line-height:1.12}h2{font-size:clamp(27px,3.2vw,38px);line-height:1.15}h3{font-size:19px}summary{font-size:18px}
+.pnl{background:#0c3840;border-color:#1d5a65}.pnl .src,.vs small{color:#b4d3d6}.vs i{background:#1d5a65}.step,.legal{border-color:#24606b}
+.wm{font-family:"Barlow Semi Condensed",Arial,sans-serif}
 </style>
 </head>
 <body>
@@ -188,18 +197,18 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
      <circle r="2.5" fill="#8a9099"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
     </g>
     <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-     <circle cx="260" cy="52" r="30" fill="#24282d" stroke="#e9c46a"/>
+     <circle cx="260" cy="52" r="30" fill="#134a54" stroke="#e9c46a"/>
      <g stroke="#e9c46a" transform="translate(260 52)"><circle r="7"/><path d="M0-15V-11M0 11V15M-15 0H-11M11 0H15M-10.6-10.6L-7.8-7.8M7.8 7.8L10.6 10.6M-10.6 10.6L-7.8 7.8M7.8-7.8L10.6-10.6"/></g>
-     <circle cx="90" cy="160" r="32" fill="#24282d" stroke="#4a5058"/>
+     <circle cx="90" cy="160" r="32" fill="#134a54" stroke="#3f8790"/>
      <g stroke="#7cc4cc" transform="translate(90 160)"><rect x="-13" y="-8" width="24" height="16" rx="3"/><path d="M14-3V3"/><path d="M-8-3V3M-3-3V3M2-3V3" stroke-width="3"/></g>
      <circle cx="260" cy="160" r="38" fill="url(#hs)" stroke="#7cc4cc"/>
      <g stroke="#fff" transform="translate(260 158)"><path d="M-15-1L0-14L15-1M-11-4V13H11V-4"/><path d="M-3 13V4H3V13"/></g>
-     <circle cx="430" cy="160" r="32" fill="#24282d" stroke="#4a5058"/>
-     <g stroke="#7cc4cc" transform="translate(430 160)"><path d="M-15 5V0L-11-7H9L14 0V5Z"/><circle cx="-8" cy="7" r="3" fill="#24282d"/><circle cx="8" cy="7" r="3" fill="#24282d"/><path d="M-9-3H10"/></g>
-     <circle cx="260" cy="278" r="20" fill="#1d2024" stroke="#4a5058" stroke-dasharray="3 4"/>
+     <circle cx="430" cy="160" r="32" fill="#134a54" stroke="#3f8790"/>
+     <g stroke="#7cc4cc" transform="translate(430 160)"><path d="M-15 5V0L-11-7H9L14 0V5Z"/><circle cx="-8" cy="7" r="3" fill="#134a54"/><circle cx="8" cy="7" r="3" fill="#134a54"/><path d="M-9-3H10"/></g>
+     <circle cx="260" cy="278" r="20" fill="#0f424b" stroke="#3f8790" stroke-dasharray="3 4"/>
      <g stroke="#8a9099" transform="translate(260 278)"><path d="M-7 9L0-9L7 9M-4.5 1H4.5M-6 5.5H6M-8-4H8"/></g>
     </g>
-    <g font-family="Inter,sans-serif" text-anchor="middle">
+    <g font-family="Figtree,sans-serif" text-anchor="middle">
      <text x="352" y="46" fill="#eef0f2" font-size="16" font-weight="600" text-anchor="start">Zonnepanelen</text>
      <text x="352" y="66" fill="#a9b0b9" font-size="13" text-anchor="start">je eigen stroom</text>
      <text x="90" y="214" fill="#eef0f2" font-size="16" font-weight="600">Thuisbatterij</text>
@@ -208,12 +217,12 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
      <text x="430" y="214" fill="#eef0f2" font-size="16" font-weight="600">Elektrische auto</text>
      <text x="430" y="233" fill="#a9b0b9" font-size="13">laden op zon</text>
      <text x="348" y="140" fill="#e9c46a" font-size="13" font-weight="700">V2H</text>
-     <text x="290" y="283" fill="#8a9099" font-size="13" text-anchor="start">Net: alleen wat over is</text>
+     <text x="290" y="283" fill="#b4d3d6" font-size="13" text-anchor="start">Net: alleen wat over is</text>
     </g>
    </svg>
    <div class="vs">
     <div><span>Zonnestroom zelf gebruiken</span><i><b style="width:100%"></b></i><small>Je bespaart het volle stroomtarief, inclusief belasting</small></div>
-    <div><span>Terugleveren aan het net</span><i><b style="width:28%;background:#5b616a"></b></i><small>Minimaal 50% van het kale tarief, min terugleverkosten</small></div>
+    <div><span>Terugleveren aan het net</span><i><b style="width:28%;background:#8fb0b4"></b></i><small>Minimaal 50% van het kale tarief, min terugleverkosten</small></div>
    </div>
    <p class="src">Illustratief. Regels volgens Rijksoverheid, december 2026.</p>
   </div>
