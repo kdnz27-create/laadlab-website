@@ -5,35 +5,181 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LaadLab | Laadpaal en thuisbatterij laten installeren</title>
 <meta name="description" content="LaadLab installeert je laadpaal en thuisbatterij volgens NEN 1010, met NEN 3140 VP-gecertificeerde installateurs, met slimme loadbalancing en een vaste prijs vooraf. Ook als je de laadpaal zelf hebt gekocht. Actief in Noord-Holland, Zuid-Holland, Utrecht, Noord-Brabant en Almere.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d1f22'/%3E%3Cpath d='M14 14H22V42H32V50H14ZM34 14H42V42H52V50H34Z' fill='%2347a3ad'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-display:swap;src:url(/fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(/fonts/barlow-700.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400 600;font-display:swap;src:url(/fonts/inter.woff2) format("woff2")}
+</style>
 <link rel="canonical" href="https://laadlab.com/">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Electrician","name":"LaadLab","url":"https://laadlab.com","description":"Installatie van laadpalen en thuisbatterijen voor particulieren en bedrijven.","email":"info@laadlab.com","telephone":"+31657514790","address":{"@type":"PostalAddress","addressCountry":"NL"},"areaServed":["Noord-Holland","Zuid-Holland","Utrecht","Noord-Brabant","Almere"],"parentOrganization":{"@type":"Organization","name":"Denzi Energy","url":"https://denzienergy.com"}}
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d1f22'/%3E%3Cpath d='M14 14H22V42H32V50H14ZM34 14H42V42H52V50H34Z' fill='%2347a3ad'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141618);--warm:light-dark(#f2f4f3,#1a1c1f);--card:light-dark(#ffffff,#202327);--ink:light-dark(#1d1f22,#eef0f2);--mute:light-dark(#545a60,#a9b0b9);--line:light-dark(#dfe3e2,#30343a);--acc:light-dark(#1d6670,#7cc4cc);--teal:#1f6f79;--dark:#1d1f22;--dark2:#272a2f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Inter,sans-serif;line-height:1.05;margin:0 0 .45em;font-weight:700}
+h1{font-size:clamp(36px,5.2vw,56px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:21px;line-height:1.2;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,92px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{font-weight:600;color:var(--acc);margin-bottom:10px;font-size:15px}
+.lead{color:var(--mute);font-size:18px}
+.ph{background:light-dark(#fff1bf,#3a3317);border-bottom:2px dashed #c99a00;padding:0 3px;border-radius:3px}
+footer .ph,.dk .ph{color:#1d1f22;background:#ffe9a3}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:none}
+.logo{text-decoration:none;margin-right:auto;color:var(--ink)}
+.wm{display:inline-block;white-space:nowrap;font:700 26px/1 "Barlow Semi Condensed",Arial,sans-serif;letter-spacing:1.5px}
+.wm i{display:inline-block;width:1.5px;height:1.3em;vertical-align:-.3em;background:#6b6e73;margin:0 7px 0 5px}
+footer .wm i{background:#8a8e94}
+.wm b{color:var(--acc);font-weight:700}
+footer .wm{color:#fff;font-size:24px}footer .wm b{color:#7cc4cc}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{text-decoration:underline}
+@media(max-width:960px){nav{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:8px;background:var(--teal);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn:hover{background:#185a63}
+.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{background:var(--warm);color:var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .pnl{padding:16px}}
+.pnl{box-shadow:0 18px 40px rgba(20,30,35,.18)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px 22px;font-size:15px;color:var(--mute)}
+.ticks li::before{content:"✓";color:var(--acc);font-weight:700;margin-right:8px}
+.pnl{background:#1a1d21;border:1px solid #30353c;border-radius:16px;padding:clamp(18px,3vw,28px)}
+.pnl .pt{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#e9c46a}
+.pnl .pt span{width:8px;height:8px;border-radius:50%;background:#e9c46a}
+.pnl h3{font-size:clamp(22px,2.4vw,28px);margin:8px 0 14px;color:#fff}
+.flow{width:100%;height:auto;display:block;border-radius:10px}
+@media(prefers-reduced-motion:reduce){.flow .dots{display:none}}
+.vs{display:grid;gap:12px;margin-top:16px}
+.vs span{font-size:14px;font-weight:600;color:#eef0f2}
+.vs i{display:block;height:10px;border-radius:5px;background:#2c3137;margin:6px 0 4px;overflow:hidden}
+.vs b{display:block;height:100%;background:#7cc4cc;border-radius:5px}
+.vs small{font-size:13px;color:#a9b0b9}
+.pnl .src{font-size:13px;color:#8a9099;margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.card p{color:var(--mute);margin:0;font-size:15.5px}
+.card ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:15px}
+.card li::before{content:"✓";color:var(--acc);font-weight:700;margin-right:8px}
+.card .go{margin-top:auto;padding-top:16px;font-weight:600;color:var(--acc);text-decoration:none}
+.card .go:hover{text-decoration:underline}
+.dk{background:var(--dark);color:#eef0f2}
+.dk .lead{color:#b5bcc5}
+.dk .kick{color:#7cc4cc}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:32px;counter-reset:s}
+.step{background:var(--dark2);border-radius:14px;padding:24px;border-top:3px solid #3a3f46}
+.step:nth-child(2){border-top-color:#7cc4cc}
+.step b{display:block;font:700 40px/1 "Barlow Semi Condensed",sans-serif;color:#7cc4cc;margin-bottom:14px}
+.step p{color:#b5bcc5;margin:0;font-size:15px}
+.step em{display:block;font-style:normal;font-size:13px;color:#7cc4cc;margin-top:10px;font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,5vw,72px);align-items:start}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.pills li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:15px}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:30px}
+.trio>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.trio>div.me{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.trio p{color:var(--mute);font-size:15.5px;margin:0}
+.trio a{font-weight:600;color:var(--acc)}
+.trio .kick{margin:0 0 4px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font:600 20px/1.3 "Barlow Semi Condensed",sans-serif;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acc);font-size:26px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:0 0 16px}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,34px);display:grid;gap:16px}
+form h2{font-size:32px;margin:0}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,textarea{font:16px Inter,system-ui,sans-serif;padding:11px 13px;min-height:46px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input[type=file]{padding:9px}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.thumbs:empty{display:none}
+.thumbs div{position:relative;width:72px;height:72px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs button{position:absolute;top:3px;right:3px;width:26px;height:26px;border-radius:50%;border:0;background:#1d1f22cc;color:#fff;font-size:16px;line-height:1;cursor:pointer}
+.thumbs small{align-self:center;font-size:14px;color:var(--mute)}
+.spin{display:inline-block;width:16px;height:16px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;vertical-align:-3px;margin-right:9px;animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:500;font-size:15px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:8px;padding:0 14px;min-height:44px;cursor:pointer}
+.chips input{width:18px;height:18px;min-height:0;accent-color:var(--teal)}
+.small{font-size:14px;color:var(--mute);margin:0}
+#ok{display:none;background:var(--teal);color:#fff;border-radius:8px;padding:13px 16px;font-weight:500}
+footer{background:var(--dark);color:#cfd4da;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:28px}
+footer h3{color:#fff;font-size:17px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.legal{border-top:1px solid #30343a;margin-top:34px;padding-top:16px;font-size:14px;color:#9aa2ac;display:flex!important;flex-wrap:wrap;gap:8px 22px}
+/* Eigen stijl van deze site */
+@font-face{font-family:Sora;font-weight:100 800;font-display:swap;src:url(/fonts/sora.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(/fonts/figtree.woff2) format("woff2")}
+:root{--warm:light-dark(#e4f1f2,#0e2a2f);--line:light-dark(#cfe3e5,#24474d);--dark:#0c3840;--dark2:#134a54}
+body,input,textarea{font-family:Figtree,system-ui,sans-serif}body{font-size:17px}
+h1,h2,h3,summary,.step b{font-family:Sora,system-ui,sans-serif;font-weight:600;letter-spacing:-.025em}
+h1{font-size:clamp(33px,4.4vw,52px);line-height:1.12}h2{font-size:clamp(27px,3.2vw,38px);line-height:1.15}h3{font-size:19px}summary{font-size:18px}
+.btn{border-radius:99px;padding:0 26px}.card,.step,.trio>div,.pnl{border-radius:26px}form{border-radius:32px}input,textarea,#ok{border-radius:14px}.chips label{border-radius:99px;padding:0 18px}
+.pnl{background:#0c3840;border-color:#1d5a65}.step{border-top:0}
+.pnl .src,.vs small{color:#b4d3d6}.vs i{background:#1d5a65}
+.legal{border-color:#24606b}
+@media(min-width:861px){.hero .pnl{order:-1}}
+.wm{font-family:"Barlow Semi Condensed",Arial,sans-serif}
+</style>
 </head>
 <body>
+
 <header>
- <a class="logo" href="#top" aria-label="LaadLab, naar boven"><span class="wm">Laad<b>Lab</b></span></a>
- <nav aria-label="Hoofdmenu"><a href="#diensten">Laadpaal en batterij</a><a href="#zakelijk">Zakelijk</a><a href="#werkwijze">Werkwijze</a><a href="#vragen">Vragen</a></nav>
- <a class="btn" href="#offerte">Offerte aanvragen</a>
-</header>
-<main id="top">
-<section class="hero">
- <div class="ttl">
-  <h1>Je laadpaal en thuisbatterij vakkundig geïnstalleerd</h1>
-  <p>Wij installeren je laadpaal en thuisbatterij netjes en veilig, afgestemd op je meterkast, je zonnepanelen en je aansluiting. Laadpaal al gekocht? Dan installeren we die ook.</p>
-  <p class="cta"><a class="btn" href="#offerte">Vraag een offerte aan</a><a class="btn alt" href="#werkwijze">Zo werken we</a></p>
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="LaadLab, naar boven"><span class="wm">LAAD<i></i><b>LAB</b></span></a>
+  <nav aria-label="Hoofdmenu">
+   <a href="#diensten">Laadpaal</a>
+   <a href="#diensten">Thuisbatterij</a>
+   <a href="#zakelijk">Zakelijk</a>
+   <a href="#werkwijze">Werkwijze</a>
+   <a href="#vragen">Vragen</a>
+   <a href="#offerte">Contact</a>
+  </nav>
+  <a class="btn" href="#offerte">Offerte aanvragen</a>
  </div>
- <div class="stage">
-  <div class="fact"><strong>Salderen stopt op 1 januari 2027</strong><p>Zelf gebruiken loont. Je bespaart het volle stroomtarief, inclusief belasting.</p><i><b style="width:100%"></b></i></div>
-  <svg class="flow" viewBox="0 0 520 320" role="img" aria-label="Energiestroom: zonnepanelen leveren aan je huis, je thuisbatterij en je elektrische auto. De auto kan met bidirectioneel laden ook stroom teruggeven aan je huis. Alleen wat over is gaat naar het net.">
+</header>
+
+<main id="top">
+<section class="band hero">
+ <div class="wrap">
+  <div>
+   <div class="kick">Installatie volgens NEN 1010, door NEN 3140 VP-gecertificeerde installateurs</div>
+   <h1>Je laadpaal en thuisbatterij vakkundig geïnstalleerd</h1>
+   <p class="lead" style="color:var(--ink);font-size:19px;font-weight:500">Wij installeren je laadpaal en thuisbatterij netjes en veilig, afgestemd op je meterkast, je zonnepanelen en je aansluiting.</p>
+   <p class="lead">Laadpaal al gekocht? Dan installeren we die ook. Je krijgt vooraf een vaste prijs en na afloop een opleverdossier.</p>
+   <div class="cta">
+    <a class="btn" href="#offerte">Vraag een offerte aan</a>
+    <a class="btn alt" href="#werkwijze">Zo werken we</a>
+   </div>
+   <ul class="ticks"><li>Vaste prijs in de offerte</li><li>Merkonafhankelijk advies</li><li>Ook je eigen gekochte laadpaal</li><li>Opleverdossier bij elke klus</li></ul>
+  </div>
+  <div class="pnl">
+   <div class="pt"><span></span>Vanaf 1 januari 2027</div>
+   <h3>Salderen stopt. Zelf gebruiken loont.</h3>
+   <svg class="flow" viewBox="0 0 520 320" role="img" aria-label="Energiestroom: zonnepanelen leveren aan je huis, je thuisbatterij en je elektrische auto. De auto kan met bidirectioneel laden ook stroom teruggeven aan je huis. Alleen wat over is gaat naar het net.">
     <defs>
+     <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#2c3137"/></pattern>
      <radialGradient id="glow"><stop offset="0" stop-color="#2f9aa6" stop-opacity=".55"/><stop offset="1" stop-color="#2f9aa6" stop-opacity="0"/></radialGradient>
      <radialGradient id="sunglow"><stop offset="0" stop-color="#e9c46a" stop-opacity=".35"/><stop offset="1" stop-color="#e9c46a" stop-opacity="0"/></radialGradient>
      <linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a8a95"/><stop offset="1" stop-color="#1a5c64"/></linearGradient>
     </defs>
-    
+    <rect width="520" height="320" fill="url(#g)"/>
     <circle cx="260" cy="160" r="92" fill="url(#glow)"/>
     <circle cx="260" cy="52" r="56" fill="url(#sunglow)"/>
     <g fill="none" stroke-width="2" stroke-linecap="round">
@@ -43,7 +189,7 @@
      <path id="p4" d="M122 160H222" stroke="#7cc4cc" opacity=".45"/>
      <path id="p5" d="M298 153H398" stroke="#e9c46a" opacity=".55"/>
      <path id="p6" d="M398 167H298" stroke="#e9c46a" opacity=".55"/>
-     <path id="p7" d="M260 198V256" stroke="#5f9aa2" stroke-dasharray="3 6"/>
+     <path id="p7" d="M260 198V256" stroke="#5b616a" stroke-dasharray="3 6"/>
     </g>
     <g class="dots">
      <circle r="3.5" fill="#bff0f4"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
@@ -52,103 +198,127 @@
      <circle r="3.5" fill="#bff0f4"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
      <circle r="3.5" fill="#ffe08a"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
      <circle r="3.5" fill="#ffe08a"><animateMotion dur="2s" begin="-1s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion></circle>
-     <circle r="2.5" fill="#a9cdd1"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
+     <circle r="2.5" fill="#8a9099"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
     </g>
     <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-     <circle cx="260" cy="52" r="30" fill="#0b444d" stroke="#e9c46a"/>
+     <circle cx="260" cy="52" r="30" fill="#134a54" stroke="#e9c46a"/>
      <g stroke="#e9c46a" transform="translate(260 52)"><circle r="7"/><path d="M0-15V-11M0 11V15M-15 0H-11M11 0H15M-10.6-10.6L-7.8-7.8M7.8 7.8L10.6 10.6M-10.6 10.6L-7.8 7.8M7.8-7.8L10.6-10.6"/></g>
-     <circle cx="90" cy="160" r="32" fill="#0b444d" stroke="#3f8790"/>
+     <circle cx="90" cy="160" r="32" fill="#134a54" stroke="#3f8790"/>
      <g stroke="#7cc4cc" transform="translate(90 160)"><rect x="-13" y="-8" width="24" height="16" rx="3"/><path d="M14-3V3"/><path d="M-8-3V3M-3-3V3M2-3V3" stroke-width="3"/></g>
      <circle cx="260" cy="160" r="38" fill="url(#hs)" stroke="#7cc4cc"/>
      <g stroke="#fff" transform="translate(260 158)"><path d="M-15-1L0-14L15-1M-11-4V13H11V-4"/><path d="M-3 13V4H3V13"/></g>
-     <circle cx="430" cy="160" r="32" fill="#0b444d" stroke="#3f8790"/>
-     <g stroke="#7cc4cc" transform="translate(430 160)"><path d="M-15 5V0L-11-7H9L14 0V5Z"/><circle cx="-8" cy="7" r="3" fill="#0b444d"/><circle cx="8" cy="7" r="3" fill="#0b444d"/><path d="M-9-3H10"/></g>
-     <circle cx="260" cy="278" r="20" fill="#083840" stroke="#3f8790" stroke-dasharray="3 4"/>
-     <g stroke="#a9cdd1" transform="translate(260 278)"><path d="M-7 9L0-9L7 9M-4.5 1H4.5M-6 5.5H6M-8-4H8"/></g>
+     <circle cx="430" cy="160" r="32" fill="#134a54" stroke="#3f8790"/>
+     <g stroke="#7cc4cc" transform="translate(430 160)"><path d="M-15 5V0L-11-7H9L14 0V5Z"/><circle cx="-8" cy="7" r="3" fill="#134a54"/><circle cx="8" cy="7" r="3" fill="#134a54"/><path d="M-9-3H10"/></g>
+     <circle cx="260" cy="278" r="20" fill="#0f424b" stroke="#3f8790" stroke-dasharray="3 4"/>
+     <g stroke="#8a9099" transform="translate(260 278)"><path d="M-7 9L0-9L7 9M-4.5 1H4.5M-6 5.5H6M-8-4H8"/></g>
     </g>
     <g font-family="Figtree,sans-serif" text-anchor="middle">
-     <text x="376" y="46" fill="#eef0f2" class="l" font-size="16" font-weight="600" text-anchor="start">Zonnepanelen</text>
-     <text x="376" y="66" fill="#b4d3d6" class="s" font-size="13" text-anchor="start">je eigen stroom</text>
-     <text x="90" y="214" fill="#eef0f2" class="l" font-size="16" font-weight="600">Thuisbatterij</text>
-     <text x="90" y="233" fill="#b4d3d6" class="s" font-size="13">opslaan voor later</text>
-     <text x="260" y="220" fill="#fff" class="l" font-size="16" font-weight="600">Je huis</text>
-     <text x="430" y="214" fill="#eef0f2" class="l" font-size="16" font-weight="600">Elektrische auto</text>
-     <text x="430" y="233" fill="#b4d3d6" class="s" font-size="13">laden op zon</text>
-     <text x="348" y="140" fill="#e9c46a" class="s" font-size="13" font-weight="700">V2H</text>
-     <text x="290" y="283" fill="#a9cdd1" class="s" font-size="13" text-anchor="start">Net: alleen wat over is</text>
+     <text x="352" y="46" fill="#eef0f2" font-size="16" font-weight="600" text-anchor="start">Zonnepanelen</text>
+     <text x="352" y="66" fill="#a9b0b9" font-size="13" text-anchor="start">je eigen stroom</text>
+     <text x="90" y="214" fill="#eef0f2" font-size="16" font-weight="600">Thuisbatterij</text>
+     <text x="90" y="233" fill="#a9b0b9" font-size="13">opslaan voor later</text>
+     <text x="260" y="220" fill="#fff" font-size="16" font-weight="600" class="hl">Je huis</text>
+     <text x="430" y="214" fill="#eef0f2" font-size="16" font-weight="600">Elektrische auto</text>
+     <text x="430" y="233" fill="#a9b0b9" font-size="13">laden op zon</text>
+     <text x="348" y="140" fill="#e9c46a" font-size="13" font-weight="700">V2H</text>
+     <text x="290" y="283" fill="#b4d3d6" font-size="13" text-anchor="start">Net: alleen wat over is</text>
     </g>
    </svg>
-  <div class="fact"><strong>Terugleveren levert minder op</strong><p>Minimaal 50% van het kale tarief, min terugleverkosten.</p><i><b style="width:28%;background:#e9c46a"></b></i></div>
- </div>
- <p class="src">Illustratief. Regels volgens Rijksoverheid, december 2026.</p>
- <ul class="strip"><li>Vaste prijs in de offerte</li><li>Merkonafhankelijk advies</li><li>Volgens NEN 1010, door NEN 3140 VP-gecertificeerde installateurs</li><li>Opleverdossier bij elke klus</li></ul>
-</section>
-<section id="diensten">
- <h2>Van één laadpaal tot een batterij die samenwerkt met je zonnepanelen</h2>
- <div class="bento">
-  <article><svg viewBox="0 0 360 170" aria-hidden="true"><path d="M60 150V40a14 14 0 0 1 14-14h42a14 14 0 0 1 14 14v110" fill="#0b444d" stroke="#7cc4cc" stroke-width="3"/><rect x="76" y="44" width="38" height="26" rx="6" fill="#7cc4cc"/><circle cx="95" cy="98" r="13" fill="none" stroke="#7cc4cc" stroke-width="3"/><path d="M108 98c40 0 26 40 60 40h20" fill="none" stroke="#e9c46a" stroke-width="4" stroke-linecap="round"/><path d="M186 150v-20l12-26h74l24 26h18v20z" fill="#7cc4cc"/><path d="M206 128l8-16h24v16zM246 112h22l14 16h-36z" fill="#083840"/><circle cx="212" cy="150" r="13" fill="#062e35" stroke="#7cc4cc" stroke-width="5"/><circle cx="286" cy="150" r="13" fill="#062e35" stroke="#7cc4cc" stroke-width="5"/></svg><h3>Laadpaal thuis</h3><p>Een laadpaal aan je gevel of op een paal bij je oprit, 1-fase of 3-fase.</p><ul><li>Slim laden via je P1-meter</li><li>Loadbalancing, dus geen uitvallende groepen</li><li>Laden op zonnestroom of in de goedkoopste uren</li></ul></article>
-  <article><svg viewBox="0 0 360 170" aria-hidden="true"><rect x="120" y="34" width="120" height="112" rx="14" fill="#0b444d" stroke="#7cc4cc" stroke-width="3" stroke-dasharray="7 7"/><rect x="148" y="48" width="64" height="84" rx="12" fill="#7cc4cc"/><rect x="160" y="60" width="40" height="22" rx="5" fill="#083840"/><circle cx="180" cy="106" r="11" fill="none" stroke="#083840" stroke-width="4"/></svg><h3>Eigen laadpaal installeren</h3><p>Zelf een laadpaal gekocht? Wij sluiten hem aan en stellen hem goed in.</p><ul><li>Alle gangbare merken</li><li>Controle van je meterkast vooraf</li><li>Instellingen in de app gecontroleerd</li></ul></article>
-  <article><svg viewBox="0 0 360 170" aria-hidden="true"><rect x="122" y="24" width="116" height="126" rx="14" fill="#0b444d" stroke="#7cc4cc" stroke-width="3"/><g fill="#7cc4cc"><rect x="138" y="116" width="84" height="20" rx="5"/><rect x="138" y="90" width="84" height="20" rx="5"/><rect x="138" y="64" width="84" height="20" rx="5"/></g><rect x="138" y="38" width="84" height="20" rx="5" fill="#e9c46a" opacity=".9"/></svg><h3>Thuisbatterij</h3><p>Sla je zonnestroom op en gebruik hem als je hem nodig hebt.</p><ul><li>Koppeling met omvormer en zonnepanelen</li><li>Aangestuurd door een EMS</li><li>Voorbereid op bidirectioneel laden (V2H)</li></ul></article>
+   <div class="vs">
+    <div><span>Zonnestroom zelf gebruiken</span><i><b style="width:100%"></b></i><small>Je bespaart het volle stroomtarief, inclusief belasting</small></div>
+    <div><span>Terugleveren aan het net</span><i><b style="width:28%;background:#8fb0b4"></b></i><small>Minimaal 50% van het kale tarief, min terugleverkosten</small></div>
+   </div>
+   <p class="src">Illustratief. Regels volgens Rijksoverheid, december 2026.</p>
+  </div>
  </div>
 </section>
-<section class="zak" id="zakelijk">
- <div>
-  <h2>Laadpunten voor je bedrijf</h2>
-  <p>Laden op de zaak, voor je eigen wagenpark of voor bezoekers. Wij installeren de laadpunten en zorgen dat ze samen binnen je aansluiting passen. Je hebt één vast aanspreekpunt, van ontwerp tot nazorg.</p>
-  <p>Voor kantoren, logistiek en wagenparken, appartementencomplexen en VvE's.</p>
-  <a class="btn" href="#offerte">Bespreek je project</a>
+
+<section class="band" id="diensten">
+ <div class="wrap">
+  <div class="kick">Diensten</div>
+  <h2>Wat we voor je installeren</h2>
+  <p class="lead">Van één laadpaal thuis tot een thuisbatterij die samenwerkt met je zonnepanelen.</p>
+  <div class="grid" id="svc"></div>
  </div>
- <div class="quad"><div><h3>Meerdere laadpunten</h3><p>Laadpunten voor personeel, wagenpark of bezoekers, verdeeld over de beschikbare capaciteit.</p></div><div><h3>Beheer met OCPP</h3><p>Laadpalen die je centraal beheert en die je later van software kunt wisselen.</p></div><div><h3>Laadpassen en verrekening</h3><p>Laden met een pas, met registratie en verrekening per medewerker of per bewoner.</p></div><div><h3>Monitoring</h3><p>Inzicht in wat er geladen wordt, en bijsturen als dat nodig is.</p></div></div>
 </section>
-<section id="werkwijze">
- <h2>Van aanvraag tot werkende laadpaal</h2>
- <p class="sub">Eerst kijken we naar je meterkast en aansluiting, daarna weet je precies wat het kost.</p>
- <ol class="lane" tabindex="0" aria-label="Werkwijze in vijf stappen">
-  <li><span style="--p:20%"></span><h3>Aanvraag</h3><p>Je vult het formulier in en stuurt foto's van je meterkast mee.</p></li>
-  <li><span style="--p:40%"></span><h3>Check van je meterkast</h3><p>Samen met Denzi Energy bekijken we aan de hand van je foto's je meterkast, faseverdeling en aansluiting, zodat de installatie meteen goed past.</p><em>Gratis bij je offerte</em></li>
-  <li><span style="--p:60%"></span><h3>Offerte</h3><p>Je krijgt een vaste prijs met precies wat we doen. Geen meerwerk achteraf zonder overleg.</p></li>
-  <li><span style="--p:80%"></span><h3>Installatie</h3><p>Onze NEN 3140 VP-gecertificeerde installateurs plaatsen en sluiten alles aan volgens NEN 1010. Een laadpaal is meestal in een dagdeel klaar.</p></li>
-  <li><span style="--p:100%"></span><h3>Oplevering</h3><p>We testen alles, leggen de app uit en je krijgt een opleverdossier met foto's en instellingen.</p></li>
- </ol>
+
+<section class="band" id="zakelijk" style="background:var(--warm)">
+ <div class="wrap split">
+  <div>
+   <div class="kick">Zakelijk</div>
+   <h2>Laadpunten voor je bedrijf</h2>
+   <p class="lead">Laden op de zaak, voor je eigen wagenpark of voor bezoekers. Wij installeren de laadpunten en zorgen dat ze samen binnen je aansluiting passen. Je hebt één vast aanspreekpunt, van ontwerp tot nazorg.</p>
+   <ul class="pills" style="margin-bottom:24px"><li>Kantoren</li><li>Logistiek en wagenparken</li><li>Appartementencomplexen en VvE's</li></ul>
+   <a class="btn" href="#offerte">Bespreek je project</a>
+  </div>
+  <div class="grid" id="biz" style="margin-top:0"></div>
+ </div>
 </section>
-<section class="sits" id="situaties">
- <h2>Herkenbaar?</h2>
- <div><div class="talk"><h3>Rijtjeshuis met oprit</h3><p>Laadpaal van 11 kW aan de gevel, kabel vanaf de meterkast. Slim laden via de P1-meter, zodat de groepen er nooit uit slaan.</p></div>
- <div class="talk"><h3>Zonnepanelen en een elektrische auto</h3><p>De laadpaal laadt overdag op zonnestroom en verder in de goedkoopste uren. Ingesteld samen met Denzi Energy.</p></div>
- <div class="talk"><h3>Meterkast te klein of 1-fase</h3><p>Eerst passen we samen met Elektricien Hofmans de meterkast aan of gaan we naar 3-fase. Daarna plaatsen we de laadpaal.</p></div>
- <div class="talk"><h3>Klein bedrijf met een paar auto's</h3><p>Twee tot vier laadpunten met loadbalancing en laadpassen, zodat je per medewerker kunt verrekenen.</p></div></div>
+
+<section class="band dk" id="werkwijze">
+ <div class="wrap">
+  <div class="kick">Werkwijze</div>
+  <h2>Van aanvraag tot werkende laadpaal</h2>
+  <p class="lead">Geen verrassingen achteraf. Eerst kijken we naar je meterkast en aansluiting, daarna weet je precies wat het kost.</p>
+  <div class="steps" id="steps"></div>
+ </div>
 </section>
-<section class="merk">
- <h2>Alle gangbare merken</h2>
- <p class="names"><span>Alfen</span> <span>Zaptec</span> <span>Easee</span> <span>Smappee</span> <span>Wallbox</span> <span>BMW</span></p>
- <p class="sub">En andere merken. Heb je al een voorkeur of de laadpaal zelf gekocht? Geen probleem. Twijfel je nog, dan adviseren we wat past bij je auto en je huis.</p>
+
+<section class="band" id="situaties" style="background:var(--warm)">
+ <div class="wrap">
+  <div class="kick">Veelvoorkomende situaties</div>
+  <h2>Zo pakken we het vaak aan</h2>
+  <p class="lead">Elk huis is anders, maar deze situaties komen we veel tegen.</p>
+  <div class="grid" id="sit"></div>
+ </div>
 </section>
-<section class="faq" id="vragen">
- <h2>Vragen over laden en opslaan</h2>
- <div><details open><summary>Hoe lang duurt de installatie van een laadpaal?</summary><p>Meestal een dagdeel. Moet de meterkast worden aangepast of ligt er een lange kabel naar je oprit, dan duurt het langer. Dat staat dan vooraf in de offerte.</p></details>
- <details><summary>Kan ik een laadpaal installeren die ik zelf heb gekocht?</summary><p>Ja. We controleren vooraf of je meterkast en aansluiting geschikt zijn en sluiten de laadpaal daarna aan.</p></details>
- <details><summary>Heb ik een vergunning nodig?</summary><p>Op je eigen terrein meestal niet. Wil je een laadpaal in de openbare ruimte, dan regel je dat via je gemeente.</p></details>
- <details><summary>Werkt een laadpaal samen met mijn zonnepanelen?</summary><p>Ja. Met slim laden gebruikt je auto zoveel mogelijk je eigen zonnestroom. Met een thuisbatterij en een EMS stem je alles op elkaar af.</p></details>
- <details><summary>Mijn meterkast is vol, wat nu?</summary><p>Dan kijken we samen met Elektricien Hofmans wat er nodig is, van een extra groep tot een nieuwe meterkast of een upgrade naar 3-fase.</p></details>
- <details><summary>Zijn jullie installateurs gecertificeerd?</summary><p>Ja. Al onze installateurs zijn NEN 3140 VP-gecertificeerd: vakbekwaam persoon voor veilig werken aan elektrische installaties. We installeren volgens NEN 1010.</p></details>
- <details><summary>Wat valt onder de garantie?</summary><p>Wij staan garant voor ons installatiewerk en de materialen die wij plaatsen. Op de laadpaal of batterij zelf geldt de garantie van de fabrikant.</p></details></div>
+
+<section class="band">
+ <div class="wrap">
+  <div class="kick">Merken</div>
+  <h2>We installeren alle gangbare merken</h2>
+  <p class="lead">Heb je al een voorkeur of de laadpaal zelf gekocht? Geen probleem. Twijfel je nog, dan adviseren we wat past bij je auto en je huis.</p>
+  <ul class="pills" id="brands"></ul>
+ </div>
 </section>
-<section class="team">
- <h2>Wie doet wat?</h2>
- <p>Wij plaatsen je laadpaal en thuisbatterij. <a href="https://denzienergy.com">Denzi Energy</a>, waar LaadLab onderdeel van is, meet je installatie door, ontwerpt het systeem en stelt EMS, faseverdeling en loadbalancing in. Moet je meterkast worden aangepast, vervangen of naar 3-fase, dan doet <a href="https://elektricien-hofmans.com">Elektricien Hofmans</a> dat.</p>
+
+<section class="band" style="background:var(--warm)">
+ <div class="wrap">
+  <div class="kick">Onderdeel van Denzi Energy</div>
+  <h2>Eén aanspreekpunt, drie vakgebieden</h2>
+  <p class="lead">LaadLab werkt samen met de andere bedrijven van Denzi Energy. Zo past je laadpaal of batterij altijd bij de rest van je installatie.</p>
+  <div class="trio" id="trio"></div>
+ </div>
 </section>
-<section class="ask" id="werkgebied">
- <h2>Offerte aanvragen</h2>
- <p class="sub">We rijden door Noord-Holland, Zuid-Holland, Utrecht, Noord-Brabant en Almere, van Amsterdam, Haarlem en Utrecht tot Den Haag, Rotterdam, Breda en Eindhoven. Woon je er net buiten? Vraag het gerust.</p>
- <form id="offerte" action="https://formsubmit.co/info@laadlab.com" method="POST" enctype="multipart/form-data" novalidate>
+
+<section class="band" id="vragen">
+ <div class="wrap split">
+  <div>
+   <div class="kick">Veelgestelde vragen</div>
+   <h2>Goed om te weten</h2>
+   <p class="lead">Staat je vraag er niet bij? Mail ons gerust.</p>
+  </div>
+  <div id="faq"></div>
+ </div>
+</section>
+
+<section class="band" id="werkgebied" style="background:var(--warm)">
+ <div class="wrap split">
+  <div>
+   <div class="kick">Werkgebied</div>
+   <h2>Actief in de Randstad, Brabant en Almere</h2>
+   <p class="lead">We werken in Noord-Holland, Zuid-Holland, Utrecht, Noord-Brabant en Almere. Woon je net buiten dit gebied? Vraag het gerust.</p>
+   <ul class="pills"><li>Amsterdam</li><li>Haarlem</li><li>Almere</li><li>Utrecht</li><li>Den Haag</li><li>Rotterdam</li><li>Breda</li><li>Eindhoven</li></ul>
+  </div>
+  <form id="offerte" action="https://formsubmit.co/info@laadlab.com" method="POST" enctype="multipart/form-data" novalidate>
    <input type="hidden" name="_subject" value="Nieuwe offerteaanvraag via laadlab.com">
    <input type="hidden" name="_next" value="https://laadlab.com/bedankt.html">
    <input type="hidden" name="_template" value="table">
    <input type="hidden" name="_captcha" value="false">
    <input type="hidden" name="Waarvoor" id="waarvoor">
    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-   <h2>Vertel ons over je situatie</h2>
-   <p class="small">Met foto's van je meterkast erbij kunnen we sneller een vaste prijs geven.</p>
+   <h2>Offerte aanvragen</h2>
+   <p class="small">Stuur foto's van je meterkast mee, dan kunnen we sneller een vaste prijs geven.</p>
    <div class="row">
     <label for="naam">Naam<input id="naam" name="Naam" autocomplete="name" required></label>
     <label for="pc">Postcode<input id="pc" name="Postcode" autocomplete="postal-code" placeholder="1234 AB"></label>
@@ -160,7 +330,7 @@
    </div>
    <fieldset>
     <legend>Waarvoor wil je een offerte?</legend>
-    <div class="chips" id="want"><label for="w0"><input type="checkbox" id="w0" value="Laadpaal">Laadpaal</label><label for="w1"><input type="checkbox" id="w1" value="Eigen laadpaal installeren">Eigen laadpaal installeren</label><label for="w2"><input type="checkbox" id="w2" value="Thuisbatterij">Thuisbatterij</label><label for="w3"><input type="checkbox" id="w3" value="Zakelijk">Zakelijk</label></div>
+    <div class="chips" id="want"></div>
    </fieldset>
    <div><label for="foto">Foto's van je meterkast, open en dicht (je kunt er meerdere kiezen, tot 10)<input id="foto" type="file" accept="image/*" multiple></label><div class="thumbs" id="thumbs"></div></div>
    <label for="msg">Toelichting<textarea id="msg" name="Toelichting" rows="4" placeholder="Bijvoorbeeld: welke auto je hebt, of je de laadpaal al hebt en hoe ver de meterkast van de parkeerplek is"></textarea></label>
@@ -168,15 +338,71 @@
    <div id="ok" role="status"></div>
    <p class="small">We gebruiken je gegevens en foto's alleen om je aanvraag te beoordelen.</p>
   </form>
+ </div>
 </section>
 </main>
-<footer>
- <div class="fbig"><span class="wm">Laad<b>Lab</b></span><p>Laadpalen en thuisbatterijen, vakkundig geïnstalleerd.</p></div>
- <p><a href="mailto:info@laadlab.com">info@laadlab.com</a><a href="tel:+31657514790">06 57 51 47 90</a></p>
- <p class="fine">© 2026 LaadLab, KvK 000029117127. LaadLab is onderdeel van <a href="https://denzienergy.com">Denzi Energy</a>, net als <a href="https://elektricien-hofmans.com">Elektricien Hofmans</a>. <a href="privacy.html">Privacyverklaring</a></p>
+
+<footer class="band">
+ <div class="wrap">
+  <div>
+   <span class="wm">LAAD<i></i><b>LAB</b></span>
+   <p style="margin-top:10px">Laadpalen en thuisbatterijen, vakkundig geïnstalleerd.</p>
+  </div>
+  <div>
+   <h3>Contact</h3>
+   <ul><li><a href="mailto:info@laadlab.com">info@laadlab.com</a></li><li><a href="tel:+31657514790">06 57 51 47 90</a></li><li>KvK 000029117127</li></ul>
+  </div>
+  <div>
+   <h3>Onderdeel van Denzi Energy</h3>
+   <ul><li><a href="https://denzienergy.com">Denzi Energy</a></li><li><a href="https://elektricien-hofmans.com">Elektricien Hofmans</a></li></ul>
+  </div>
+ </div>
+ <div class="wrap legal"><span>© 2026 LaadLab</span><a href="/privacy.html">Privacyverklaring</a><span class="ph">Algemene voorwaarden</span></div>
 </footer>
+
 <script>
 {
+const ul=a=>a.length?`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`:'';
+document.getElementById('svc').innerHTML=[
+ ['Laadpaal thuis','Een laadpaal aan je gevel of op een paal bij je oprit, 1-fase of 3-fase.',['Slim laden via je P1-meter','Loadbalancing, dus geen uitvallende groepen','Laden op zonnestroom of in de goedkoopste uren']],
+ ['Eigen laadpaal installeren','Zelf een laadpaal gekocht? Wij sluiten hem aan en stellen hem goed in.',['Alle gangbare merken','Controle van je meterkast vooraf','Instellingen in de app gecontroleerd']],
+ ['Thuisbatterij','Sla je zonnestroom op en gebruik hem als je hem nodig hebt.',['Koppeling met omvormer en zonnepanelen','Aangestuurd door een EMS','Voorbereid op bidirectioneel laden (V2H)']]
+].map(([t,d,l])=>`<div class="card"><h3>${t}</h3><p>${d}</p>${ul(l)}<a class="go" href="#offerte">Vraag een offerte aan</a></div>`).join('');
+document.getElementById('biz').innerHTML=[
+ ['Meerdere laadpunten','Laadpunten voor personeel, wagenpark of bezoekers, verdeeld over de beschikbare capaciteit.'],
+ ['Beheer met OCPP','Laadpalen die je centraal beheert en die je later van software kunt wisselen.'],
+ ['Laadpassen en verrekening','Laden met een pas, met registratie en verrekening per medewerker of per bewoner.'],
+ ['Monitoring','Inzicht in wat er geladen wordt, en bijsturen als dat nodig is.']
+].map(([t,d])=>`<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join('');
+document.getElementById('steps').innerHTML=[
+ ['Aanvraag','Je vult het formulier in en stuurt foto\'s van je meterkast mee.',''],
+ ['Check van je meterkast','Samen met Denzi Energy bekijken we aan de hand van je foto\'s je meterkast, faseverdeling en aansluiting, zodat de installatie meteen goed past.','Gratis bij je offerte'],
+ ['Offerte','Je krijgt een vaste prijs met precies wat we doen. Geen meerwerk achteraf zonder overleg.',''],
+ ['Installatie','Onze NEN 3140 VP-gecertificeerde installateurs plaatsen en sluiten alles aan volgens NEN 1010. Een laadpaal is meestal in een dagdeel klaar.',''],
+ ['Oplevering','We testen alles, leggen de app uit en je krijgt een opleverdossier met foto\'s en instellingen.','']
+].map(([t,d,e],i)=>`<div class="step"><b>${i+1}</b><h3>${t}</h3><p>${d}</p>${e?`<em>${e}</em>`:''}</div>`).join('');
+document.getElementById('sit').innerHTML=[
+ ['Rijtjeshuis met oprit','Laadpaal van 11 kW aan de gevel, kabel vanaf de meterkast. Slim laden via de P1-meter, zodat de groepen er nooit uit slaan.'],
+ ['Zonnepanelen en een elektrische auto','De laadpaal laadt overdag op zonnestroom en verder in de goedkoopste uren. Ingesteld samen met Denzi Energy.'],
+ ['Meterkast te klein of 1-fase','Eerst passen we samen met Elektricien Hofmans de meterkast aan of gaan we naar 3-fase. Daarna plaatsen we de laadpaal.'],
+ ['Klein bedrijf met een paar auto\'s','Twee tot vier laadpunten met loadbalancing en laadpassen, zodat je per medewerker kunt verrekenen.']
+].map(([t,d])=>`<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join('');
+document.getElementById('brands').innerHTML=['Alfen','Zaptec','Easee','Smappee','Wallbox','BMW','En andere merken'].map(b=>`<li>${b}</li>`).join('');
+document.getElementById('trio').innerHTML=[
+ ['Denzi Energy','Meten en configureren','Meet je installatie door, ontwerpt het systeem en stelt EMS, faseverdeling en loadbalancing in.','https://denzienergy.com','denzienergy.com',0],
+ ['LaadLab','Laadpaal en thuisbatterij','Installeert je laadpaal en thuisbatterij volgens het ontwerp. Dat zijn wij.','','',1],
+ ['Elektricien Hofmans','Meterkast','Past je meterkast aan of vervangt hem, inclusief een upgrade naar 3-fase.','https://elektricien-hofmans.com','elektricien-hofmans.com',0]
+].map(([t,w,d,u,l,me])=>`<div${me?' class="me"':''}><div class="kick">${w}</div><h3>${t}</h3><p>${d}</p>${u?`<p style="margin-top:10px"><a href="${u}">${l}</a></p>`:''}</div>`).join('');
+document.getElementById('faq').innerHTML=[
+ ['Hoe lang duurt de installatie van een laadpaal?','Meestal een dagdeel. Moet de meterkast worden aangepast of ligt er een lange kabel naar je oprit, dan duurt het langer. Dat staat dan vooraf in de offerte.'],
+ ['Kan ik een laadpaal installeren die ik zelf heb gekocht?','Ja. We controleren vooraf of je meterkast en aansluiting geschikt zijn en sluiten de laadpaal daarna aan.'],
+ ['Heb ik een vergunning nodig?','Op je eigen terrein meestal niet. Wil je een laadpaal in de openbare ruimte, dan regel je dat via je gemeente.'],
+ ['Werkt een laadpaal samen met mijn zonnepanelen?','Ja. Met slim laden gebruikt je auto zoveel mogelijk je eigen zonnestroom. Met een thuisbatterij en een EMS stem je alles op elkaar af.'],
+ ['Mijn meterkast is vol, wat nu?','Dan kijken we samen met Elektricien Hofmans wat er nodig is, van een extra groep tot een nieuwe meterkast of een upgrade naar 3-fase.'],
+ ['Zijn jullie installateurs gecertificeerd?','Ja. Al onze installateurs zijn NEN 3140 VP-gecertificeerd: vakbekwaam persoon voor veilig werken aan elektrische installaties. We installeren volgens NEN 1010.'],
+ ['Wat valt onder de garantie?','Wij staan garant voor ons installatiewerk en de materialen die wij plaatsen. Op de laadpaal of batterij zelf geldt de garantie van de fabrikant.']
+].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+document.getElementById('want').innerHTML=['Laadpaal','Eigen laadpaal installeren','Thuisbatterij','Zakelijk'].map((o,i)=>`<label for="w${i}"><input type="checkbox" id="w${i}" value="${o}">${o}</label>`).join('');
 const f=document.getElementById('offerte'),ok=document.getElementById('ok');
 const btn=f.querySelector('button[type=submit]'),inp=document.getElementById('foto'),th=document.getElementById('thumbs');
 const busy=ok=>{clearTimeout(ok._t);const say=t=>ok.innerHTML='<span class="spin"></span>'+t;

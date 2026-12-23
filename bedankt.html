@@ -5,24 +5,157 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bedankt | LaadLab</title>
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://laadlab.com/bedankt.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d1f22'/%3E%3Cpath d='M14 14H22V42H32V50H14ZM34 14H42V42H52V50H34Z' fill='%2347a3ad'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<style>
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-display:swap;src:url(/fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(/fonts/barlow-700.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400 600;font-display:swap;src:url(/fonts/inter.woff2) format("woff2")}
+</style>
+<link rel="canonical" href="https://laadlab.com/bedankt.html">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141618);--warm:light-dark(#f2f4f3,#1a1c1f);--card:light-dark(#ffffff,#202327);--ink:light-dark(#1d1f22,#eef0f2);--mute:light-dark(#545a60,#a9b0b9);--line:light-dark(#dfe3e2,#30343a);--acc:light-dark(#1d6670,#7cc4cc);--teal:#1f6f79;--dark:#1d1f22;--dark2:#272a2f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Inter,sans-serif;line-height:1.05;margin:0 0 .45em;font-weight:700}
+h1{font-size:clamp(36px,5.2vw,56px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:21px;line-height:1.2;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,92px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{font-weight:600;color:var(--acc);margin-bottom:10px;font-size:15px}
+.lead{color:var(--mute);font-size:18px}
+.ph{background:light-dark(#fff1bf,#3a3317);border-bottom:2px dashed #c99a00;padding:0 3px;border-radius:3px}
+footer .ph,.dk .ph{color:#1d1f22;background:#ffe9a3}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:none}
+.logo{text-decoration:none;margin-right:auto;color:var(--ink)}
+.wm{display:inline-block;white-space:nowrap;font:700 26px/1 "Barlow Semi Condensed",Arial,sans-serif;letter-spacing:1.5px}
+.wm i{display:inline-block;width:1.5px;height:1.3em;vertical-align:-.3em;background:#6b6e73;margin:0 7px 0 5px}
+footer .wm i{background:#8a8e94}
+.wm b{color:var(--acc);font-weight:700}
+footer .wm{color:#fff;font-size:24px}footer .wm b{color:#7cc4cc}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{text-decoration:underline}
+@media(max-width:960px){nav{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:8px;background:var(--teal);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn:hover{background:#185a63}
+.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{background:var(--dark);color:#eef0f2}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero .kick{color:#7cc4cc}
+.hero .lead{color:#c3c9d0}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px 22px;font-size:15px;color:#c3c9d0}
+.ticks li::before{content:"✓";color:#7cc4cc;font-weight:700;margin-right:8px}
+.art{width:100%;height:auto;display:block;border-radius:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.card p{color:var(--mute);margin:0;font-size:15.5px}
+.card ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:15px}
+.card li::before{content:"✓";color:var(--acc);font-weight:700;margin-right:8px}
+.card .go{margin-top:auto;padding-top:16px;font-weight:600;color:var(--acc);text-decoration:none}
+.card .go:hover{text-decoration:underline}
+.dk{background:var(--dark);color:#eef0f2}
+.dk .lead{color:#b5bcc5}
+.dk .kick{color:#7cc4cc}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:32px;counter-reset:s}
+.step{background:var(--dark2);border-radius:14px;padding:24px;border-top:3px solid #3a3f46}
+.step:nth-child(2){border-top-color:#7cc4cc}
+.step b{display:block;font:700 40px/1 "Barlow Semi Condensed",sans-serif;color:#7cc4cc;margin-bottom:14px}
+.step p{color:#b5bcc5;margin:0;font-size:15px}
+.step em{display:block;font-style:normal;font-size:13px;color:#7cc4cc;margin-top:10px;font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,5vw,72px);align-items:start}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.pills li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:15px}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:30px}
+.trio>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.trio>div.me{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.trio p{color:var(--mute);font-size:15.5px;margin:0}
+.trio a{font-weight:600;color:var(--acc)}
+.trio .kick{margin:0 0 4px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font:600 20px/1.3 "Barlow Semi Condensed",sans-serif;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acc);font-size:26px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:0 0 16px}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,34px);display:grid;gap:16px}
+form h2{font-size:32px;margin:0}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,textarea{font:16px Inter,system-ui,sans-serif;padding:11px 13px;min-height:46px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input[type=file]{padding:9px}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:500;font-size:15px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:8px;padding:0 14px;min-height:44px;cursor:pointer}
+.chips input{width:18px;height:18px;min-height:0;accent-color:var(--teal)}
+.small{font-size:14px;color:var(--mute);margin:0}
+#ok{display:none;background:var(--teal);color:#fff;border-radius:8px;padding:13px 16px;font-weight:500}
+footer{background:var(--dark);color:#cfd4da;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:28px}
+footer h3{color:#fff;font-size:17px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.legal{border-top:1px solid #30343a;margin-top:34px;padding-top:16px;font-size:14px;color:#9aa2ac;display:flex!important;flex-wrap:wrap;gap:8px 22px}
+/* Eigen stijl van deze site */
+@font-face{font-family:Sora;font-weight:100 800;font-display:swap;src:url(/fonts/sora.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(/fonts/figtree.woff2) format("woff2")}
+:root{--warm:light-dark(#e4f1f2,#0e2a2f);--line:light-dark(#cfe3e5,#24474d);--dark:#0c3840;--dark2:#134a54}
+body,input,textarea{font-family:Figtree,system-ui,sans-serif}body{font-size:17px}
+h1,h2,h3,summary,.step b{font-family:Sora,system-ui,sans-serif;font-weight:600;letter-spacing:-.025em}
+h1{font-size:clamp(33px,4.4vw,52px);line-height:1.12}h2{font-size:clamp(27px,3.2vw,38px);line-height:1.15}h3{font-size:19px}summary{font-size:18px}
+.btn{border-radius:99px;padding:0 26px}.card,.step,.trio>div,.pnl{border-radius:26px}form{border-radius:32px}input,textarea,#ok{border-radius:14px}.chips label{border-radius:99px;padding:0 18px}
+.pnl{background:#0c3840;border-color:#1d5a65}.step{border-top:0}
+.pnl .src,.vs small{color:#b4d3d6}.vs i{background:#1d5a65}
+.legal{border-color:#24606b}
+@media(min-width:861px){.hero .pnl{order:-1}}
+.wm{font-family:"Barlow Semi Condensed",Arial,sans-serif}
+</style>
 </head>
 <body>
 <header>
- <a class="logo" href="./" aria-label="LaadLab, naar de homepage"><span class="wm">Laad<b>Lab</b></span></a>
- <nav aria-label="Hoofdmenu"><a href="./#diensten">Laadpaal en batterij</a><a href="./#zakelijk">Zakelijk</a><a href="./#werkwijze">Werkwijze</a><a href="./#vragen">Vragen</a></nav>
- <a class="btn" href="./#offerte">Offerte aanvragen</a>
+ <div class="wrap">
+  <a class="logo" href="/#top" aria-label="LaadLab, naar boven"><span class="wm">LAAD<i></i><b>LAB</b></span></a>
+  <nav aria-label="Hoofdmenu">
+   <a href="/#diensten">Laadpaal</a>
+   <a href="/#diensten">Thuisbatterij</a>
+   <a href="/#zakelijk">Zakelijk</a>
+   <a href="/#werkwijze">Werkwijze</a>
+   <a href="/#vragen">Vragen</a>
+   <a href="/#offerte">Contact</a>
+  </nav>
+  <a class="btn" href="/#offerte">Offerte aanvragen</a>
+ </div>
 </header>
-<main class="done"><svg viewBox="0 0 220 120" aria-hidden="true"><rect x="10" y="20" width="180" height="80" rx="22" fill="none" stroke="#7cc4cc" stroke-width="6"/><rect x="196" y="44" width="14" height="32" rx="6" fill="#7cc4cc"/><g fill="#7cc4cc"><rect x="28" y="38" width="32" height="44" rx="8"/><rect x="68" y="38" width="32" height="44" rx="8"/><rect x="108" y="38" width="32" height="44" rx="8"/></g><rect x="148" y="38" width="24" height="44" rx="8" fill="#e9c46a"/></svg>
-<h1>Je aanvraag is binnen</h1>
-<p>We nemen binnen 3 werkdagen contact met je op. Iets vergeten? Mail het naar <a href="mailto:info@laadlab.com">info@laadlab.com</a>.</p>
-<a class="btn" href="./">Terug naar LaadLab</a></main>
-<footer>
- <div class="fbig"><span class="wm">Laad<b>Lab</b></span><p>Laadpalen en thuisbatterijen, vakkundig geïnstalleerd.</p></div>
- <p><a href="mailto:info@laadlab.com">info@laadlab.com</a><a href="tel:+31657514790">06 57 51 47 90</a></p>
- <p class="fine">© 2026 LaadLab, KvK 000029117127. LaadLab is onderdeel van <a href="https://denzienergy.com">Denzi Energy</a>, net als <a href="https://elektricien-hofmans.com">Elektricien Hofmans</a>. <a href="privacy.html">Privacyverklaring</a></p>
+<main class="band"><div class="wrap" style="max-width:760px;min-height:40vh">
+<h1>Bedankt voor je aanvraag</h1>
+<p class="lead">We hebben je aanvraag ontvangen en nemen binnen 3 werkdagen contact met je op.</p>
+<p class="lead">Heb je nog iets vergeten? Mail het gerust naar <a href="mailto:info@laadlab.com">info@laadlab.com</a>.</p>
+<p><a class="btn" href="/">Terug naar de homepage</a></p>
+</div></main>
+<footer class="band">
+ <div class="wrap">
+  <div>
+   <span class="wm">LAAD<i></i><b>LAB</b></span>
+   <p style="margin-top:10px">Laadpalen en thuisbatterijen, vakkundig geïnstalleerd.</p>
+  </div>
+  <div>
+   <h3>Contact</h3>
+   <ul><li><a href="mailto:info@laadlab.com">info@laadlab.com</a></li><li><a href="tel:+31657514790">06 57 51 47 90</a></li><li>KvK 000029117127</li></ul>
+  </div>
+  <div>
+   <h3>Onderdeel van Denzi Energy</h3>
+   <ul><li><a href="https://denzienergy.com">Denzi Energy</a></li><li><a href="https://elektricien-hofmans.com">Elektricien Hofmans</a></li></ul>
+  </div>
+ </div>
+ <div class="wrap legal"><span>© 2026 LaadLab</span><a href="/privacy.html">Privacyverklaring</a><span class="ph">Algemene voorwaarden</span></div>
 </footer>
 </body>
 </html>
